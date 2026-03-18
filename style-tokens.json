@@ -1,0 +1,97 @@
+{
+  "colors": {
+    "background-soft": "#FAF3E1",
+    "card-background": "#F5E7C6",
+    "accent-primary": "#FA8112",
+    "accent-hover": "#E0710F",
+    "text-dark": "#222222",
+    "text-muted": "#555555",
+    "white": "#FFFFFF",
+    "overlay-start": "rgba(250, 243, 225, 0.85)",
+    "overlay-end": "rgba(250, 243, 225, 0)"
+  },
+  "typography": {
+    "font-heading": "'Playfair Display', Georgia, 'Times New Roman', serif",
+    "font-body": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
+    "scale": {
+      "xs": "0.75rem",
+      "sm": "0.875rem",
+      "base": "1rem",
+      "lg": "1.25rem",
+      "xl": "1.5rem",
+      "2xl": "2rem",
+      "3xl": "2.5rem",
+      "4xl": "3.5rem"
+    },
+    "line-height": {
+      "tight": 1.2,
+      "normal": 1.6,
+      "relaxed": 1.8
+    },
+    "weight": {
+      "normal": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    }
+  },
+  "spacing": {
+    "2xs": "0.25rem",
+    "xs": "0.5rem",
+    "sm": "0.75rem",
+    "md": "1rem",
+    "lg": "1.5rem",
+    "xl": "2rem",
+    "2xl": "3rem",
+    "3xl": "4rem",
+    "4xl": "6rem"
+  },
+  "buttons": {
+    "primary": {
+      "background": "#FA8112",
+      "color": "#FFFFFF",
+      "border-radius": "50px",
+      "padding": "0.875rem 2.25rem",
+      "font-size": "1rem",
+      "font-weight": 600,
+      "hover-background": "#E0710F",
+      "focus-outline": "3px solid rgba(250, 129, 18, 0.5)"
+    },
+    "secondary": {
+      "background": "transparent",
+      "color": "#222222",
+      "border": "2px solid #222222",
+      "border-radius": "50px",
+      "padding": "0.875rem 2.25rem",
+      "font-size": "1rem",
+      "font-weight": 600,
+      "hover-background": "rgba(34, 34, 34, 0.06)",
+      "focus-outline": "3px solid rgba(34, 34, 34, 0.3)"
+    }
+  },
+  "components": {
+    "card": {
+      "background": "#F5E7C6",
+      "border-radius": "16px",
+      "padding": "1.5rem",
+      "box-shadow": "0 2px 12px rgba(34, 34, 34, 0.06)"
+    },
+    "modal": {
+      "backdrop": "rgba(34, 34, 34, 0.5)",
+      "background": "#FAF3E1",
+      "border-radius": "20px",
+      "max-width": "560px"
+    },
+    "nav": {
+      "height": "72px",
+      "background": "rgba(250, 243, 225, 0.95)",
+      "backdrop-filter": "blur(10px)"
+    }
+  },
+  "breakpoints": {
+    "sm": "480px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px"
+  }
+}
